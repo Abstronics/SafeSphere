@@ -1,0 +1,10 @@
+SafeSphere – ESP32 GPIO pin mapping
+Component	ESP32 GPIO	Connection
+MQ-2 gas/smoke sensor	GPIO 34	Analog output (AO)
+MQ-135 air-quality sensor	GPIO 35	Analog output (AO)
+Flame sensor	GPIO 32	Digital output (DO)
+Active buzzer	GPIO 25	BC547 transistor driver
+Red LED	GPIO 26	Through current-limiting resistor
+Silence push button	GPIO 19	Button input
+LCD SDA	GPIO 21	I2C data
+LCD SCL	GPIO 22	I2C clock
